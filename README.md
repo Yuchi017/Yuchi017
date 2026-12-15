@@ -11,7 +11,7 @@ I work on large language models: how they make decisions and use context, and ho
 #### Selected publications
 
 - **How Does Soft Context Compression Adapt to New Knowledge? Test-Time Refinement on Top of Supervised Training** (first author)
-  arXiv 2026 · [[paper]](https://arxiv.org/abs/2612.00825) [[code]](https://github.com/Yuchi017/soft-compression-new-knowledge)
+  AAAI 2027 Workshop (FrontierIR) · [[paper]](https://arxiv.org/abs/2612.00825) [[code]](https://github.com/Yuchi017/soft-compression-new-knowledge)
 - **Overwhelmed by Choice: Studying LLM Decision Making at Scale** (first author)
   NeurIPS 2026 Workshop (TAE) · [[paper]](https://arxiv.org/abs/2609.32809) [[code]](https://github.com/Yuchi017/overwhelmed-by-choice)
 - **Learning to Select Visual In-Context Demonstrations**
